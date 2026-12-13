@@ -23,7 +23,7 @@ export const Hero = () => {
           </Reveal>
           <Reveal>
             <p className={styles.aboutCopy}>
-              I turn ideas into reliable products people actually use. With 6+
+              I turn ideas into reliable products people actually use. With 7+
               years across fintech, healthcare, commerce and AI, I help
               businesses design, build and launch scalable platforms, from
               first concept to production. Let&apos;s build something great.

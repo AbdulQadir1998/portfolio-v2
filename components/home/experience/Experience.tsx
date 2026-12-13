@@ -16,10 +16,10 @@ const experience = [
   {
     title: "Consultancy Outfit",
     position: "Technical Team Lead",
-    time: "Sep 2026 - Present",
+    time: "Nov 2025 - Present",
     location: "Lahore, Pakistan",
     description:
-      "Tech Lead and hands-on engineer for TripInSync and WellnessGram, UK platforms built from scratch. Lead a team of 5, own architecture and technical direction, and design 12+ NestJS microservices behind Next.js front ends, and build AI agents and LLM workflows (PCN appeal drafting grounded in UK case law, risk prediction, deadline alerts, clinician-checked guidance). Set up AWS, Docker and CI/CD, integrate DVLA checks, EV charging networks and Open Banking payments, and lead planning, code reviews and mentoring.",
+      "Tech Lead and hands-on engineer for TripInSync, a UK platform for PCN appeals, smart parking, EV charging, MOT checks and fleet compliance, built from scratch. Lead a team of 5, own architecture, delivery and quality, design 12+ NestJS microservices behind Next.js front ends, and build AI agents and LLM workflows (PCN appeal drafting grounded in UK case law, risk prediction, deadline alerts, in-app assistant). Set up AWS, Docker and CI/CD, integrate DVLA checks, EV charging networks and Open Banking payments, build role-based portals for personal, corporate, fleet and legal users, and lead planning, code reviews and mentoring.",
     tech: [
       "Next.js",
       "Nest.js",
@@ -37,7 +37,7 @@ const experience = [
   {
     title: "Ubiquify Digital",
     position: "Senior Software Engineer",
-    time: "Apr 2025 - Jul 2026",
+    time: "Apr 2025 - Nov 2025",
     location: "Lahore, Pakistan",
     description:
       "Led development of scalable SaaS platforms, including an AI-powered SEO Agent Platform (Claude APIs + n8n) automating keyword research, SERP analysis, content planning, generation and publishing. Built multi-tenant SaaS with automated tenant provisioning, CMS, video streaming and e-commerce, plus RFQ/quotation systems. Integrated Google Search Console, SEO APIs, Slack and email, and deployed on AWS (EC2, RDS, S3) with Docker and CI/CD.",

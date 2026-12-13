@@ -14,7 +14,7 @@ export const About = () => {
           <Reveal>
             <p className={`${styles.aboutText} ${styles.highlightFirstLetter}`}>
               Howdy! I&apos;m Abdul Qadir, a Senior Software Engineer and
-              Technical Team Lead with 6+ years of experience turning business
+              Technical Team Lead with 7+ years of experience turning business
               ideas into dependable software products.
               <br />
               <br />
@@ -29,7 +29,7 @@ export const About = () => {
               Lately I build AI-powered products: intelligent assistants and
               agents that automate repetitive work, answer customer questions
               and help people make better decisions. Examples include UK
-              platforms for parking-fine appeals and family wellness, and an
+              a UK platform for parking-fine appeals and smart mobility, and an
               AI SEO platform that plans and publishes content automatically.
             </p>
           </Reveal>
